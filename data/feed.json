@@ -1,6 +1,6 @@
 {
-  "ingestedAt": "2026-12-31T20:21:45.597529+00:00",
-  "ingestedAtLabel": "31 December 2026, 20:21 UTC",
+  "ingestedAt": "2026-12-31T21:25:09.804281+00:00",
+  "ingestedAtLabel": "31 December 2026, 21:25 UTC",
   "sources": {
     "gss": {
       "ok": true,
@@ -93,33 +93,33 @@
         },
         {
           "rank": 2,
-          "topic": "Prof Klutse",
-          "civic": true
+          "topic": "#AsedaAllNight26",
+          "civic": false
         },
         {
           "rank": 3,
-          "topic": "JJ Gabriel",
-          "civic": false
-        },
-        {
-          "rank": 4,
-          "topic": "#FTYRAVE27",
-          "civic": false
-        },
-        {
-          "rank": 5,
           "topic": "Kumasi Expressway",
           "civic": true
         },
         {
+          "rank": 4,
+          "topic": "JJ Gabriel",
+          "civic": false
+        },
+        {
+          "rank": 5,
+          "topic": "Stake",
+          "civic": false
+        },
+        {
           "rank": 6,
-          "topic": "Endrick",
+          "topic": "#FTYRAVE27",
           "civic": false
         },
         {
           "rank": 7,
-          "topic": "Stake",
-          "civic": false
+          "topic": "#NewEconomy",
+          "civic": true
         },
         {
           "rank": 8,
@@ -128,13 +128,13 @@
         },
         {
           "rank": 9,
-          "topic": "#NewEconomy",
-          "civic": true
+          "topic": "Jubilee Park",
+          "civic": false
         },
         {
           "rank": 10,
-          "topic": "Estevao",
-          "civic": false
+          "topic": "Prof Klutse",
+          "civic": true
         },
         {
           "rank": 11,
@@ -153,52 +153,52 @@
         },
         {
           "rank": 14,
-          "topic": "#fop2026",
+          "topic": "Estevao",
           "civic": false
         },
         {
           "rank": 15,
-          "topic": "Mings",
+          "topic": "#fop2026",
           "civic": false
         },
         {
           "rank": 16,
-          "topic": "Ipswich",
+          "topic": "Mings",
           "civic": false
         },
         {
           "rank": 17,
-          "topic": "Tom Saintfiet",
+          "topic": "Ipswich",
           "civic": false
         },
         {
           "rank": 18,
-          "topic": "#SupercarSpectacle",
+          "topic": "Tom Saintfiet",
           "civic": false
         },
         {
           "rank": 19,
-          "topic": "Bishop Joel Duncan-Williams",
+          "topic": "Faith",
           "civic": false
         },
         {
           "rank": 20,
-          "topic": "Adenta Foster Home",
+          "topic": "Bishop Joel Duncan-Williams",
           "civic": false
         },
         {
           "rank": 21,
-          "topic": "WHAT A YEAR",
+          "topic": "Endrick",
           "civic": false
         },
         {
           "rank": 22,
-          "topic": "GETFUND",
-          "civic": true
+          "topic": "Adenta Foster Home",
+          "civic": false
         },
         {
           "rank": 23,
-          "topic": "Sunderland",
+          "topic": "Thanksgiving",
           "civic": false
         },
         {
@@ -208,7 +208,7 @@
         },
         {
           "rank": 25,
-          "topic": "Courtois",
+          "topic": "uncle ebo whyte",
           "civic": false
         }
       ]
@@ -223,14 +223,9 @@
           "published": "Thu, 31 Dec 2026 15:38:20 GMT"
         },
         {
-          "title": "Ghana formalises diplomatic privileges for Catholic Church after 55 years - Modern Ghana",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1l2d05KVVhDcTB5SzU5X0ZaNGVJaE90dFhtOWlReGFnZy1QNGF2b180dTdQdTAwSkJXX2RZZU9WaHEtbHRXUUpBSFBQZUdnX3EtOVo2SVZQeXNNUGVRUWxBR3hqTVc0T2IzeExON0xlZ1hld05oR0xza1ExNzhYSTgwRE5sTXp0bnVUeG5aamRoOVBEVVBmMkt0Z3nSAZsBQVVfeXFMTlEwLWZSaWdhRkNMazl6cV96SWxXN0pUNkd4WEdDUUhkcmlJeGwzY0xzVGRXZUwzWVdvbFg1dlhQNF9NczRvWS1HM2Rkc0YzbU16WVZTakk4SW02dHNXclVDaVk1SFRJcmE2Rm9jZFhzYmlyN2FxY09ydXVKWG1SSjVIT25rZjIzOGUxYld1NlpJYnlpYjJiSkhvVEk?oc=5",
-          "published": "Thu, 31 Dec 2026 12:00:00 GMT"
-        },
-        {
-          "title": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5",
-          "published": "Tue, 29 Dec 2026 19:54:00 GMT"
+          "title": "2026 Year in Review: Ghana\u2019s Economic Recovery and Political Developments | Ghana News - Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nVHNpV19wV2xFbU1oVmJwdlBDQjNtZ0Nxem9iZDZSYjlzVkdUMzliWjlBRF9tLUJCblpzcjlDbjVMMk91azRsZDBYSHY4ODcwSHNpXzdhU3p3NElQMXhMcWNob9IBXEFVX3lxTFBQZ1FfeG5KMXhXMTJyVmxsdlpfV29WYXFyVDRJT1ZEVUIwSmk1cDg2S3E2WlpaR1dkVDJJSXZKUzEyY0hHWXcxay1FeUt0b3ptSGhHTXhUWEVKZk5p?oc=5",
+          "published": "Thu, 31 Dec 2026 20:20:00 GMT"
         },
         {
           "title": "The Year of the Firsts: Ghanaian women who made history in 2026 - GhanaWeb",
@@ -263,19 +258,24 @@
           "published": "Thu, 31 Dec 2026 19:02:18 GMT"
         },
         {
-          "title": "Ghana Police website has carried hidden porn and gambling links for two years - 3News",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbFNna2dLRDdDWTB0RGd3Q0ZjVm9Qaml2SFlTclJKb2t2MUFqQW9PaTdsTE5qdi01aEZnSXV6cVhfajFnOHVEYXpUZW9TTV9lOGFHZ0xPS2ktQjB1TTJlTUxiYnBpWW5BVUR2Z2lmNUtTbko1dGk1Ym5B?oc=5",
-          "published": "Thu, 31 Dec 2026 06:20:29 GMT"
+          "title": "How to get a cannabis licence in Ghana - MyJoyOnline",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CdkZwaGdJRlA1TEpqeUtyYm1PeEVxVjBrYWpEQjh4WTNzdUhTeTlNTkoxb3pEQVl2M09TUFVCa3NMZzRDQ09MNmRIemU5dVI4bFRZYVUwS3hlNWtsTG9YczBXc2JjQ3RPN2FjUXZoSXphQTVKeHc?oc=5",
+          "published": "Thu, 31 Dec 2026 18:26:10 GMT"
         },
         {
-          "title": "Ghana: 5 political battles that will define the race for power in 2028 - The Africa Report",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWdXUkVuNVZObWc4OEZkeUxmNzNNOS1mM2F0Y3hNeGpiS0pmaFRKREhxU2NSYV95Ujd4T2xQc1p5dnV5VW55TXRGdllGLWptSFZOZDFhNURjNTlkQTF0anZTSUZPWmJwbENTdzF3dTR6dG50WmhLM0o0OU9BOU9aSUlrVnNJakVfN3M4dnA1cllJTlRWWGNsTVpyeGhVMllJMXhZbE1ra2c3Um1LM2c?oc=5",
-          "published": "Thu, 31 Dec 2026 10:49:45 GMT"
+          "title": "Galamsey: We can\u2019t sacrifice Ghana\u2019s future for votes \u2013 Zanetor to NDC - CitiNewsroom.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQU95dW43TVVydFhQblI3RjNNakJwcEFBVjB1d1NoRmMzUlZmYTNjTEZoU1FvUUhybHE1MWxmZWZJdGlkMjBZYlRFQW1IalViR2tNanBUM05XaEoxZmNGN3dWdVk2V3lQRWpUdDNfWG5ZVU1sTHFXTjlDVTlKMk0wQWNCeDJ6WG5GaTJXeWUyMndxanBEbDB3SnBhc0pKVk92MlZuMUF3?oc=5",
+          "published": "Thu, 31 Dec 2026 16:13:00 GMT"
         },
         {
           "title": "National service allowance increase: Ghana president John Mahama raise personnel stipend from Ghc 715 to Ghc 1,200, announce new uniform - BBC",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ySkhpR0xMc3Z0WjNCZHo3QTV5TzdzOTNXMnFFRkV4T01PR3AwYjVLS001eENNZmZrYV84NU5KZi04amtVUklzWVZuVEd1d3NUc3Q2elZpdVA5WXJXVFHSAWNBVV95cUxPaHFWOURHY09hM0pyTVIzNzFmR0k5STluY1ZwamF6WnptTUdBMVd4R24zOHltaTB6cWw5ZE9mZnZMc2Z0MHEyVjdKV0U4TFBXcXMtbmdfN3JzVl83Z2h3RE4tWUE?oc=5",
           "published": "Tue, 29 Dec 2026 15:35:16 GMT"
+        },
+        {
+          "title": "Ghana: 5 political battles that will define the race for power in 2028 - The Africa Report",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWdXUkVuNVZObWc4OEZkeUxmNzNNOS1mM2F0Y3hNeGpiS0pmaFRKREhxU2NSYV95Ujd4T2xQc1p5dnV5VW55TXRGdllGLWptSFZOZDFhNURjNTlkQTF0anZTSUZPWmJwbENTdzF3dTR6dG50WmhLM0o0OU9BOU9aSUlrVnNJakVfN3M4dnA1cllJTlRWWGNsTVpyeGhVMllJMXhZbE1ra2c3Um1LM2c?oc=5",
+          "published": "Thu, 31 Dec 2026 10:49:45 GMT"
         }
       ]
     }
@@ -284,22 +284,8 @@
     {
       "day": "31 Dec 2026",
       "pillar": "Radar",
-      "title": "Prof Klutse",
-      "caption": "Prof Klutse is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 2 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
-      "firstComment": "Source to verify: https://trends24.in/ghana/",
-      "facts": [
-        "Prof Klutse is trending or newly published",
-        "Primary source, date, and unit still needed",
-        "No number goes out without a receipt"
-      ],
-      "source": "trends24 Ghana",
-      "status": "needs-check"
-    },
-    {
-      "day": "31 Dec 2026",
-      "pillar": "Radar",
       "title": "Kumasi Expressway",
-      "caption": "Kumasi Expressway is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 5 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "caption": "Kumasi Expressway is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 3 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
       "firstComment": "Source to verify: https://trends24.in/ghana/",
       "facts": [
         "Kumasi Expressway is trending or newly published",
@@ -313,7 +299,7 @@
       "day": "31 Dec 2026",
       "pillar": "Radar",
       "title": "#NewEconomy",
-      "caption": "#NewEconomy is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 9 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "caption": "#NewEconomy is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 7 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
       "firstComment": "Source to verify: https://trends24.in/ghana/",
       "facts": [
         "#NewEconomy is trending or newly published",
@@ -326,11 +312,11 @@
     {
       "day": "31 Dec 2026",
       "pillar": "Radar",
-      "title": "GETFUND",
-      "caption": "GETFUND is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 22 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "title": "Prof Klutse",
+      "caption": "Prof Klutse is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 10 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
       "firstComment": "Source to verify: https://trends24.in/ghana/",
       "facts": [
-        "GETFUND is trending or newly published",
+        "Prof Klutse is trending or newly published",
         "Primary source, date, and unit still needed",
         "No number goes out without a receipt"
       ],
@@ -410,25 +396,11 @@
     {
       "day": "31 Dec 2026",
       "pillar": "Radar",
-      "title": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior",
-      "caption": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
-      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5",
+      "title": "Galamsey: We can\u2019t sacrifice Ghana\u2019s future for votes \u2013 Zanetor to NDC - CitiNewsroom.com",
+      "caption": "Galamsey: We can\u2019t sacrifice Ghana\u2019s future for votes \u2013 Zanetor to NDC - CitiNewsroom.com is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxOQU95dW43TVVydFhQblI3RjNNakJwcEFBVjB1d1NoRmMzUlZmYTNjTEZoU1FvUUhybHE1MWxmZWZJdGlkMjBZYlRFQW1IalViR2tNanBUM05XaEoxZmNGN3dWdVk2V3lQRWpUdDNfWG5ZVU1sTHFXTjlDVTlKMk0wQWNCeDJ6WG5GaTJXeWUyMndxanBEbDB3SnBhc0pKVk92MlZuMUF3?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMipgFBVV95cUxOQU95dW43TVVydFhQblI3RjNNakJwcEFBVjB1d1NoRmMzUlZmYTNjTEZoU1FvUUhybHE1MWxmZWZJdGlkMjBZYlRFQW1IalViR2tNanBUM05XaEoxZmNGN3dWdVk2V3lQRWpUdDNfWG5ZVU1sTHFXTjlDVTlKMk0wQWNCeDJ6WG5GaTJXeWUyMndxanBEbDB3SnBhc0pKVk92MlZuMUF3?oc=5",
       "facts": [
-        "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior is trending or newly published",
-        "Primary source, date, and unit still needed",
-        "No number goes out without a receipt"
-      ],
-      "source": "Google News Ghana",
-      "status": "needs-check"
-    },
-    {
-      "day": "31 Dec 2026",
-      "pillar": "Radar",
-      "title": "Ghana Police website has carried hidden porn and gambling links for two years - 3News",
-      "caption": "Ghana Police website has carried hidden porn and gambling links for two years - 3News is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTFBYbFNna2dLRDdDWTB0RGd3Q0ZjVm9Qaml2SFlTclJKb2t2MUFqQW9PaTdsTE5qdi01aEZnSXV6cVhfajFnOHVEYXpUZW9TTV9lOGFHZ0xPS2ktQjB1TTJlTUxiYnBpWW5BVUR2Z2lmNUtTbko1dGk1Ym5B?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
-      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbFNna2dLRDdDWTB0RGd3Q0ZjVm9Qaml2SFlTclJKb2t2MUFqQW9PaTdsTE5qdi01aEZnSXV6cVhfajFnOHVEYXpUZW9TTV9lOGFHZ0xPS2ktQjB1TTJlTUxiYnBpWW5BVUR2Z2lmNUtTbko1dGk1Ym5B?oc=5",
-      "facts": [
-        "Ghana Police website has carried hidden porn and gambling links for two years - 3News is trending or newly published",
+        "Galamsey: We can\u2019t sacrifice Ghana\u2019s future for votes \u2013 Zanetor to NDC - CitiNewsroom.com is trending or newly published",
         "Primary source, date, and unit still needed",
         "No number goes out without a receipt"
       ],
