@@ -1,0 +1,454 @@
+{
+  "ingestedAt": "2026-12-31T19:14:15.632867+00:00",
+  "ingestedAtLabel": "31 December 2026, 19:14 UTC",
+  "sources": {
+    "gss": {
+      "ok": true,
+      "label": "GSS",
+      "data": {
+        "ok": true,
+        "inflation": "5.4%",
+        "inflationPeriod": "November 2026",
+        "gdpQuarterly": "6.9%",
+        "gdpQuarter": "2026 Q3",
+        "gdpAnnual": "6.0%",
+        "gdpYear": "2025",
+        "source": "https://statsghana.gov.gh/"
+      }
+    },
+    "npa": {
+      "ok": true,
+      "label": "NPA",
+      "data": {
+        "ok": true,
+        "window": "Wed, 16th Dec, 2026 Thu, 31st Dec, 2026",
+        "petrol": "12.44",
+        "diesel": "15.97",
+        "lpg": "13.07",
+        "source": "https://npa.gov.gh/"
+      }
+    },
+    "dubawa": {
+      "ok": true,
+      "label": "Dubawa Ghana",
+      "data": [
+        {
+          "title": "False! Abu Trica not released from US prison as claimed",
+          "url": "https://ghana.dubawa.org/false-abu-trica-not-released-from-us-prison-as-claimed/"
+        },
+        {
+          "title": "Viral Social Studies textbook cover with image of accident victim,\u2026",
+          "url": "https://ghana.dubawa.org/viral-social-studies-textbook-cover-with-image-of-accident-victim-ai-generated/"
+        },
+        {
+          "title": "What you need to know about these seven major digital\u2026",
+          "url": "https://ghana.dubawa.org/what-you-need-to-know-about-these-seven-major-digital-investigations-by-dubawa-in-2026/"
+        },
+        {
+          "title": "Haruna Mohammed\u2019s claim Ghana did not increase electricity, water tariffs\u2026",
+          "url": "https://ghana.dubawa.org/haruna-mohammeds-claim-ghana-did-not-increase-electricity-water-tariffs-in-2022-false/"
+        },
+        {
+          "title": "False! Ghana\u2019s GDP growth did not fall to 4.8% in\u2026",
+          "url": "https://ghana.dubawa.org/false-ghanas-gdp-growth-did-not-fall-to-4-8-in-2025/"
+        },
+        {
+          "title": "Ghana\u2019s 2023/2024 cocoa output, not the country\u2019s all-time low as\u2026",
+          "url": "https://ghana.dubawa.org/ghanas-2023-2024-cocoa-output-not-the-countrys-all-time-low-as-claimed/"
+        },
+        {
+          "title": "Joshua Zaato\u2019s claim 70% of Ghanaians are food insecure, false",
+          "url": "https://ghana.dubawa.org/joshua-zaatos-claim-70-of-ghanaians-are-food-insecure-false/"
+        },
+        {
+          "title": "Gideon Boako\u2019s claim inflation was 3.6% in 2025, false",
+          "url": "https://ghana.dubawa.org/gideon-boakos-claim-inflation-was-3-6-in-2025-false/"
+        },
+        {
+          "title": "Claim Ghana\u2019s 2024 foreign exchange reserves better than 2026, false ",
+          "url": "https://ghana.dubawa.org/is-ghanas-2024-foreign-exchange-reserve-better-than-2026/"
+        },
+        {
+          "title": "GNPC\u2019s share of net CAPI not 50% under NPP, as claimed",
+          "url": "https://ghana.dubawa.org/gnpcs-share-of-net-capi-not-50-under-npp-as-claimed/"
+        },
+        {
+          "title": "False! William Ruto not ranked Africa\u2019s best-performing president",
+          "url": "https://ghana.dubawa.org/false-william-ruto-not-ranked-africas-best-performing-president/"
+        },
+        {
+          "title": "False! Akufo-Addo not ordained as Anglican bishop",
+          "url": "https://ghana.dubawa.org/false-akufo-addo-not-ordained-as-anglican-bishop/"
+        }
+      ]
+    },
+    "trends": {
+      "ok": true,
+      "label": "Ghana X trends",
+      "data": [
+        {
+          "rank": 1,
+          "topic": "Prof Klutse",
+          "civic": true
+        },
+        {
+          "rank": 2,
+          "topic": "Happy New Year",
+          "civic": false
+        },
+        {
+          "rank": 3,
+          "topic": "#FTYRAVE27",
+          "civic": false
+        },
+        {
+          "rank": 4,
+          "topic": "JJ Gabriel",
+          "civic": false
+        },
+        {
+          "rank": 5,
+          "topic": "#SupercarSpectacle",
+          "civic": false
+        },
+        {
+          "rank": 6,
+          "topic": "Borteyman Stadium",
+          "civic": false
+        },
+        {
+          "rank": 7,
+          "topic": "Kumasi Expressway",
+          "civic": true
+        },
+        {
+          "rank": 8,
+          "topic": "Endrick",
+          "civic": false
+        },
+        {
+          "rank": 9,
+          "topic": "#NewEconomy",
+          "civic": true
+        },
+        {
+          "rank": 10,
+          "topic": "McLaren",
+          "civic": false
+        },
+        {
+          "rank": 11,
+          "topic": "obuasi",
+          "civic": false
+        },
+        {
+          "rank": 12,
+          "topic": "Adenta Foster Home",
+          "civic": false
+        },
+        {
+          "rank": 13,
+          "topic": "Estevao",
+          "civic": false
+        },
+        {
+          "rank": 14,
+          "topic": "Ipswich",
+          "civic": false
+        },
+        {
+          "rank": 15,
+          "topic": "Lunin",
+          "civic": false
+        },
+        {
+          "rank": 16,
+          "topic": "#fivehourswithmario",
+          "civic": false
+        },
+        {
+          "rank": 17,
+          "topic": "#fop2026",
+          "civic": false
+        },
+        {
+          "rank": 18,
+          "topic": "Bishop Joel Duncan-Williams",
+          "civic": false
+        },
+        {
+          "rank": 19,
+          "topic": "Mings",
+          "civic": false
+        },
+        {
+          "rank": 20,
+          "topic": "Stake",
+          "civic": false
+        },
+        {
+          "rank": 21,
+          "topic": "Tom Saintfiet",
+          "civic": false
+        },
+        {
+          "rank": 22,
+          "topic": "WHAT A YEAR",
+          "civic": false
+        },
+        {
+          "rank": 23,
+          "topic": "Sunderland",
+          "civic": false
+        },
+        {
+          "rank": 24,
+          "topic": "Xlimkid",
+          "civic": false
+        },
+        {
+          "rank": 25,
+          "topic": "Nigerians",
+          "civic": false
+        }
+      ]
+    },
+    "news": {
+      "ok": true,
+      "label": "Google News Ghana",
+      "data": [
+        {
+          "title": "GFA pays US$5m World Cup windfall into Ghana Sports Fund, US$8m to follow - Graphic Online",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRy1PcDRqd29pR3A0VHlFMFlRM0NFVHNSTmJVRUpJQjZUaEU2Mzh1QUxaZHFqNXc0MGhqd3B6YWtwbDdENVp3dC1EeW5ESnMtajFmaEY1ZHBDb09CbV9wV2JlVzdTSzF5cUhpVzYxQlpBejNKY1lKTTJuZXU0Qi1lNmplcmktbE5nbGp6T0I1Z2lIMFUyeFNTQzBMb3JjSWc2eU4zdHhuV2pnQXZGNVZnYWxDdWpPTXlsbEI5Z3U2dHc?oc=5",
+          "published": "Thu, 31 Dec 2026 05:42:31 GMT"
+        },
+        {
+          "title": "Ghana formalises diplomatic privileges for Catholic Church after 55 years - Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1l2d05KVVhDcTB5SzU5X0ZaNGVJaE90dFhtOWlReGFnZy1QNGF2b180dTdQdTAwSkJXX2RZZU9WaHEtbHRXUUpBSFBQZUdnX3EtOVo2SVZQeXNNUGVRUWxBR3hqTVc0T2IzeExON0xlZ1hld05oR0xza1ExNzhYSTgwRE5sTXp0bnVUeG5aamRoOVBEVVBmMkt0Z3nSAZsBQVVfeXFMTlEwLWZSaWdhRkNMazl6cV96SWxXN0pUNkd4WEdDUUhkcmlJeGwzY0xzVGRXZUwzWVdvbFg1dlhQNF9NczRvWS1HM2Rkc0YzbU16WVZTakk4SW02dHNXclVDaVk1SFRJcmE2Rm9jZFhzYmlyN2FxY09ydXVKWG1SSjVIT25rZjIzOGUxYld1NlpJYnlpYjJiSkhvVEk?oc=5",
+          "published": "Thu, 31 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "title": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5",
+          "published": "Tue, 29 Dec 2026 19:54:00 GMT"
+        },
+        {
+          "title": "The Year of the Firsts: Ghanaian women who made history in 2026 - GhanaWeb",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ktTVNVNGJJa3hlZ1RHQlEwSEViUXVIcnFzNEVpUFEtQlViOHBDRmp6VWdXM1VmRjZSUUV3d3BZajFmRVM5S05JdjlrdWJlT01pQlp5MGdmQjZUQXlqYzZTQl9ROTFSVnkxVFFTYWJ6ZXNPQzRQNUwtbm9QWW1sOVR4elo5ZGl5dDA0d3ZYTF9Rd25HaldVZE9ub1ltZmV1QW1Dckp1WHU4b1Z1UmhibWFIcGdaeWYxZ2QtRUZB?oc=5",
+          "published": "Thu, 31 Dec 2026 11:31:30 GMT"
+        },
+        {
+          "title": "Ghana lost 39 peacekeepers as UNIFIL ends its 48-year Lebanon mission - Yen News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHl0ajJibkRpV3l5WHRXZEJtMHhRMTNnQ2gxd0pudDZFblV1alZHWDdjaXVqVVJzYWtFOXdkaFh2ZkczNTl6WmFJbEhjQnBzcENIc0J0dl9SN2tjRmU0ajhaUy12cnY0MDI4WHNHYzBIQzBHWU03QW8wQ0ZHOXA1NUNNbHJQaVVjVDRLNnV5ejFDeDB6Z1N1dzZ0TXZUY3JXOEtMSmtkeEY?oc=5",
+          "published": "Thu, 31 Dec 2026 10:40:09 GMT"
+        },
+        {
+          "title": "12 Countries that have welcomed 2027 while Ghana waits for midnight - Pulse Ghana",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUZsZ3RFNFZ3R1hkczU3aWl4TUpjdUFjcDdHSmFJZE5RUTI3bnBLcmN2dG1TWXZ5eFdId05zRmlmRkU3NTVjbnhLMTNrUlBWRlJzOGNkOVlGXzNzWVBvWnE2NUp4UGRnQ2V6VF9jQmFoOHNvTmc3VzRldEFjdE9OaG95a3VBek5feEJQaW9xU29fNXow?oc=5",
+          "published": "Thu, 31 Dec 2026 17:30:15 GMT"
+        },
+        {
+          "title": "Tottenham congratulate former Ghana coach Chris Hughton on receiving OBE - GhanaSoccernet",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGgzZWNnSHVMeExkQW1PQ04zZnJNcHdnMG03MzJJa0JHYWdhVFBaNDhlcmdEVTZpZlFlX3FJVE9iWldFeE5zVVk3N1k4WG9KQ0I0dEZCakFZVWlNbHNBUXJMWHUwZ0o2R1N1ZGRHVlh0RDZ0b1dqeHZTWk1XTHJveE9Cc3FVWGcxS2w3VVpubHhqVmFzREI4NmUxOHdSVUk?oc=5",
+          "published": "Thu, 31 Dec 2026 11:48:45 GMT"
+        },
+        {
+          "title": "A Season of Gratitude: GFA celebrates X1\u2019s partnership and support - Ghana Football Association",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2hqenBoRmxaaXRtZVlPZ1cwSFRweXZxUmJhRXF5N24xdVhuRnJLTG02aUJUc3lEbWpfTDFVTkRkQm9IcEFOLU5FNGpDTHZxUURVRHBpc3RyZUxuX3NWem5MSHZXdnBmZ0M3bWgzYlJGNTZXY0JaQjVGV0d1VUgycHVqMDQ2N2l6aGdra29CLXhvd9IBmgFBVV95cUxOeFJHcmxjellIVE1mQzFuUGt4T2pISUxkX1phZFNsMVRNNnpOTnBBS01BUVlGRVJGcEFwc2M4U095blp2OXRrSnZDM3lXZ0xOTjFGanphM2dZYTAzS1FfT1dZRFVEVTFIRk5vUS04YjRHSHZaN0VUSGNmWElxQklvSjRmR2FOMjdZTHZoUDVLYzJlSndJcVYwMUdB?oc=5",
+          "published": "Thu, 31 Dec 2026 16:47:00 GMT"
+        },
+        {
+          "title": "Texas food creator plans Ghana visit after cooking series - NewsGhana",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YSV8zV2czQ2trQ1FFSFRlWXlJcDFnUTFkZ0Y0RDRlYmFZSGt1U292ZUZlSTJUSE1BY2FiR2VybGRnS0pLaU0xNWVEU0lzRktsSTNGQXA2czJVaTBPXzNpUk5rZ3FiTDVUalJOdkxHa0lDYmdGWnUtQm1jMUU?oc=5",
+          "published": "Thu, 31 Dec 2026 19:02:18 GMT"
+        },
+        {
+          "title": "Ghana Police website has carried hidden porn and gambling links for two years - 3News",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbFNna2dLRDdDWTB0RGd3Q0ZjVm9Qaml2SFlTclJKb2t2MUFqQW9PaTdsTE5qdi01aEZnSXV6cVhfajFnOHVEYXpUZW9TTV9lOGFHZ0xPS2ktQjB1TTJlTUxiYnBpWW5BVUR2Z2lmNUtTbko1dGk1Ym5B?oc=5",
+          "published": "Thu, 31 Dec 2026 06:20:29 GMT"
+        },
+        {
+          "title": "Ghana: 5 political battles that will define the race for power in 2028 - The Africa Report",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWdXUkVuNVZObWc4OEZkeUxmNzNNOS1mM2F0Y3hNeGpiS0pmaFRKREhxU2NSYV95Ujd4T2xQc1p5dnV5VW55TXRGdllGLWptSFZOZDFhNURjNTlkQTF0anZTSUZPWmJwbENTdzF3dTR6dG50WmhLM0o0OU9BOU9aSUlrVnNJakVfN3M4dnA1cllJTlRWWGNsTVpyeGhVMllJMXhZbE1ra2c3Um1LM2c?oc=5",
+          "published": "Thu, 31 Dec 2026 10:49:45 GMT"
+        },
+        {
+          "title": "National service allowance increase: Ghana president John Mahama raise personnel stipend from Ghc 715 to Ghc 1,200, announce new uniform - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ySkhpR0xMc3Z0WjNCZHo3QTV5TzdzOTNXMnFFRkV4T01PR3AwYjVLS001eENNZmZrYV84NU5KZi04amtVUklzWVZuVEd1d3NUc3Q2elZpdVA5WXJXVFHSAWNBVV95cUxPaHFWOURHY09hM0pyTVIzNzFmR0k5STluY1ZwamF6WnptTUdBMVd4R24zOHltaTB6cWw5ZE9mZnZMc2Z0MHEyVjdKV0U4TFBXcXMtbmdfN3JzVl83Z2h3RE4tWUE?oc=5",
+          "published": "Tue, 29 Dec 2026 15:35:16 GMT"
+        }
+      ]
+    }
+  },
+  "drafts": [
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "Prof Klutse",
+      "caption": "Prof Klutse is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 1 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://trends24.in/ghana/",
+      "facts": [
+        "Prof Klutse is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "trends24 Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "Kumasi Expressway",
+      "caption": "Kumasi Expressway is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 7 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://trends24.in/ghana/",
+      "facts": [
+        "Kumasi Expressway is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "trends24 Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "#NewEconomy",
+      "caption": "#NewEconomy is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 9 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://trends24.in/ghana/",
+      "facts": [
+        "#NewEconomy is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "trends24 Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "False! Abu Trica not released from US prison as claimed",
+      "caption": "False! Abu Trica not released from US prison as claimed is in the Ghana conversation today.\n\nWhy it is on the desk: Dubawa published a new check or explainer.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Dubawa Ghana\nhttps://ghana.dubawa.org/false-abu-trica-not-released-from-us-prison-as-claimed/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://ghana.dubawa.org/false-abu-trica-not-released-from-us-prison-as-claimed/",
+      "facts": [
+        "False! Abu Trica not released from US prison as claimed is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Dubawa Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "Viral Social Studies textbook cover with image of accident victim,\u2026",
+      "caption": "Viral Social Studies textbook cover with image of accident victim,\u2026 is in the Ghana conversation today.\n\nWhy it is on the desk: Dubawa published a new check or explainer.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Dubawa Ghana\nhttps://ghana.dubawa.org/viral-social-studies-textbook-cover-with-image-of-accident-victim-ai-generated/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://ghana.dubawa.org/viral-social-studies-textbook-cover-with-image-of-accident-victim-ai-generated/",
+      "facts": [
+        "Viral Social Studies textbook cover with image of accident victim,\u2026 is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Dubawa Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "What you need to know about these seven major digital\u2026",
+      "caption": "What you need to know about these seven major digital\u2026 is in the Ghana conversation today.\n\nWhy it is on the desk: Dubawa published a new check or explainer.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Dubawa Ghana\nhttps://ghana.dubawa.org/what-you-need-to-know-about-these-seven-major-digital-investigations-by-dubawa-in-2026/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://ghana.dubawa.org/what-you-need-to-know-about-these-seven-major-digital-investigations-by-dubawa-in-2026/",
+      "facts": [
+        "What you need to know about these seven major digital\u2026 is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Dubawa Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "Haruna Mohammed\u2019s claim Ghana did not increase electricity, water tariffs\u2026",
+      "caption": "Haruna Mohammed\u2019s claim Ghana did not increase electricity, water tariffs\u2026 is in the Ghana conversation today.\n\nWhy it is on the desk: Dubawa published a new check or explainer.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Dubawa Ghana\nhttps://ghana.dubawa.org/haruna-mohammeds-claim-ghana-did-not-increase-electricity-water-tariffs-in-2022-false/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://ghana.dubawa.org/haruna-mohammeds-claim-ghana-did-not-increase-electricity-water-tariffs-in-2022-false/",
+      "facts": [
+        "Haruna Mohammed\u2019s claim Ghana did not increase electricity, water tariffs\u2026 is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Dubawa Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "False! Ghana\u2019s GDP growth did not fall to 4.8% in\u2026",
+      "caption": "False! Ghana\u2019s GDP growth did not fall to 4.8% in\u2026 is in the Ghana conversation today.\n\nWhy it is on the desk: Dubawa published a new check or explainer.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Dubawa Ghana\nhttps://ghana.dubawa.org/false-ghanas-gdp-growth-did-not-fall-to-4-8-in-2025/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://ghana.dubawa.org/false-ghanas-gdp-growth-did-not-fall-to-4-8-in-2025/",
+      "facts": [
+        "False! Ghana\u2019s GDP growth did not fall to 4.8% in\u2026 is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Dubawa Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "GFA pays US$5m World Cup windfall into Ghana Sports Fund, US$8m to follow - Graphic Online",
+      "caption": "GFA pays US$5m World Cup windfall into Ghana Sports Fund, US$8m to follow - Graphic Online is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxQRy1PcDRqd29pR3A0VHlFMFlRM0NFVHNSTmJVRUpJQjZUaEU2Mzh1QUxaZHFqNXc0MGhqd3B6YWtwbDdENVp3dC1EeW5ESnMtajFmaEY1ZHBDb09CbV9wV2JlVzdTSzF5cUhpVzYxQlpBejNKY1lKTTJuZXU0Qi1lNmplcmktbE5nbGp6T0I1Z2lIMFUyeFNTQzBMb3JjSWc2eU4zdHhuV2pnQXZGNVZnYWxDdWpPTXlsbEI5Z3U2dHc?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRy1PcDRqd29pR3A0VHlFMFlRM0NFVHNSTmJVRUpJQjZUaEU2Mzh1QUxaZHFqNXc0MGhqd3B6YWtwbDdENVp3dC1EeW5ESnMtajFmaEY1ZHBDb09CbV9wV2JlVzdTSzF5cUhpVzYxQlpBejNKY1lKTTJuZXU0Qi1lNmplcmktbE5nbGp6T0I1Z2lIMFUyeFNTQzBMb3JjSWc2eU4zdHhuV2pnQXZGNVZnYWxDdWpPTXlsbEI5Z3U2dHc?oc=5",
+      "facts": [
+        "GFA pays US$5m World Cup windfall into Ghana Sports Fund, US$8m to follow - Graphic Online is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Google News Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior",
+      "caption": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5",
+      "facts": [
+        "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Google News Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "Ghana Police website has carried hidden porn and gambling links for two years - 3News",
+      "caption": "Ghana Police website has carried hidden porn and gambling links for two years - 3News is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTFBYbFNna2dLRDdDWTB0RGd3Q0ZjVm9Qaml2SFlTclJKb2t2MUFqQW9PaTdsTE5qdi01aEZnSXV6cVhfajFnOHVEYXpUZW9TTV9lOGFHZ0xPS2ktQjB1TTJlTUxiYnBpWW5BVUR2Z2lmNUtTbko1dGk1Ym5B?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbFNna2dLRDdDWTB0RGd3Q0ZjVm9Qaml2SFlTclJKb2t2MUFqQW9PaTdsTE5qdi01aEZnSXV6cVhfajFnOHVEYXpUZW9TTV9lOGFHZ0xPS2ktQjB1TTJlTUxiYnBpWW5BVUR2Z2lmNUtTbko1dGk1Ym5B?oc=5",
+      "facts": [
+        "Ghana Police website has carried hidden porn and gambling links for two years - 3News is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Google News Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "National service allowance increase: Ghana president John Mahama raise personnel stipend from Ghc 715 to Ghc 1,200, announce new uniform - BBC",
+      "caption": "National service allowance increase: Ghana president John Mahama raise personnel stipend from Ghc 715 to Ghc 1,200, announce new uniform - BBC is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMiXkFVX3lxTE5ySkhpR0xMc3Z0WjNCZHo3QTV5TzdzOTNXMnFFRkV4T01PR3AwYjVLS001eENNZmZrYV84NU5KZi04amtVUklzWVZuVEd1d3NUc3Q2elZpdVA5WXJXVFHSAWNBVV95cUxPaHFWOURHY09hM0pyTVIzNzFmR0k5STluY1ZwamF6WnptTUdBMVd4R24zOHltaTB6cWw5ZE9mZnZMc2Z0MHEyVjdKV0U4TFBXcXMtbmdfN3JzVl83Z2h3RE4tWUE?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ySkhpR0xMc3Z0WjNCZHo3QTV5TzdzOTNXMnFFRkV4T01PR3AwYjVLS001eENNZmZrYV84NU5KZi04amtVUklzWVZuVEd1d3NUc3Q2elZpdVA5WXJXVFHSAWNBVV95cUxPaHFWOURHY09hM0pyTVIzNzFmR0k5STluY1ZwamF6WnptTUdBMVd4R24zOHltaTB6cWw5ZE9mZnZMc2Z0MHEyVjdKV0U4TFBXcXMtbmdfN3JzVl83Z2h3RE4tWUE?oc=5",
+      "facts": [
+        "National service allowance increase: Ghana president John Mahama raise personnel stipend from Ghc 715 to Ghc 1,200, announce new uniform - BBC is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "Google News Ghana",
+      "status": "needs-check"
+    }
+  ],
+  "note": "Daily snapshot plus on-demand trending drafts. Drafts wait for a human check before Facebook."
+}
