@@ -149,6 +149,15 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 2rem; }
 .trend-row.civic { font-weight: 700; }
 .source-ok { color: var(--ok); }
 .source-bad { color: var(--false); }
+.day-jump { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 1rem; }
+.day-jump button {
+  padding: 0.2rem 0.55rem;
+  font-size: 0.85rem;
+}
+.day-jump button.active { background: var(--green); color: #f6f1e6; }
+.january-day { margin-top: 1rem; }
+.january-day.today { border-color: var(--gold); }
+.reel-card { border-top: 1px solid var(--line); padding-top: 0.9rem; margin-top: 0.9rem; }
 @media (max-width: 860px) {
   .grid-4, .grid-3, .grid-2, .studio-wrap, .log-row { grid-template-columns: 1fr; }
   .bar-row { grid-template-columns: 6.2rem 1fr 3.6rem; }

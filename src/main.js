@@ -13,9 +13,11 @@ import {
   SOURCES,
   TAP_TO_PAY,
 } from "./data.js";
+import { JANUARY, JANUARY_RULES, januaryItems } from "./january.js";
 
 const ROUTES = [
   ["home", "Home"],
+  ["january", "January"],
   ["radar", "Radar"],
   ["numbers", "Numbers"],
   ["fuel", "Fuel"],
@@ -128,7 +130,8 @@ function home() {
         <h2>What goes public</h2>
         <p>Everyday Ghana tech, official numbers, scored public performance, and claim checks. The desk ingests public sources every day, and again when a trending issue appears. Every post carries a source line. Family posts stay on Friends.</p>
         <div class="actions">
-          <a class="btn" href="#/radar">Open today’s radar</a>
+          <a class="btn" href="#/january">Open the January timetable</a>
+          <a class="btn ghost" href="#/radar">Today’s radar</a>
           <a class="btn ghost" href="${SITE.facebookUrl}" target="_blank" rel="noreferrer">Facebook profile</a>
         </div>
       </article>
@@ -149,6 +152,76 @@ function home() {
         </article>
       `).join("")}
     </div>
+  `;
+}
+
+function todayIso() {
+  const now = new Date();
+  const month = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${now.getFullYear()}-${month}-${day}`;
+}
+
+function january() {
+  const saved = loadDesk();
+  const posted = saved.januaryPosted || {};
+  const items = januaryItems();
+  const done = items.filter((item) => posted[item.id]).length;
+  const today = todayIso();
+  const focus = JANUARY.find((day) => day.date === today) || JANUARY[0];
+  return `
+    <p class="kicker">January 2027 timetable</p>
+    <h1>Two Reels a day. You still press Publish.</h1>
+    <p>Film yourself. Copy the hook, the spoken script, and the caption. If Radar has a checkable civic claim, replace the evening Reel. I cannot log into Facebook or post for you.</p>
+    <p class="note" id="january-count">${done} of ${items.length} January items marked posted. Target for the month is a working daily habit. 20,000 followers is a later result, not a January promise.</p>
+    <article class="card" style="margin-top:1rem">
+      <h2>Rules</h2>
+      <ul>${JANUARY_RULES.map((rule) => `<li>${rule}</li>`).join("")}</ul>
+    </article>
+    <div class="day-jump">
+      ${JANUARY.map((day) => `<button type="button" class="ghost ${day.date === focus.date ? "active" : ""}" data-jan-jump="${day.date}">${day.label.replace(/^[A-Za-z]+ /, "")}</button>`).join("")}
+    </div>
+    <h2 style="margin-top:1.2rem">${focus.date === today ? "Today" : "Start here"} · ${focus.label}</h2>
+    <p class="meta">${focus.theme}</p>
+    ${JANUARY.map((day) => januaryDay(day, posted, day.date === focus.date)).join("")}
+  `;
+}
+
+function januaryDay(day, posted, open) {
+  return `
+    <section class="card january-day ${open ? "today" : ""}" id="jan-${day.date}">
+      <h2>${day.label}</h2>
+      <p class="meta">${day.theme}</p>
+      ${day.reels.map((item) => januaryCard(item, posted)).join("")}
+      ${januaryCard({ ...day.post, slot: "Text post", series: "Saveable post", hook: day.post.title, say: "", facts: [], waitFor: "", swap: false, duration: "" }, posted)}
+    </section>
+  `;
+}
+
+function januaryCard(item, posted) {
+  return `
+    <article class="reel-card">
+      <span class="pill gold">${escapeHtml(item.slot)}</span>
+      <span class="pill">${escapeHtml(item.series)}</span>
+      ${posted[item.id] ? `<span class="pill ok">Posted</span>` : ""}
+      <h3>${escapeHtml(item.hook)}</h3>
+      ${item.duration ? `<p class="meta">${item.duration}. Film your face. Put the number on screen.</p>` : ""}
+      ${item.waitFor ? `<p class="note">Wait for: ${escapeHtml(item.waitFor)}</p>` : ""}
+      ${item.swap ? `<p class="meta">Radar swap: if a civic claim is moving, replace this evening Reel.</p>` : ""}
+      ${item.say ? `<p><strong>Say this</strong></p><div class="caption">${escapeHtml(item.say)}</div>` : ""}
+      <p><strong>Caption</strong></p>
+      <div class="caption">${escapeHtml(item.caption)}</div>
+      <p class="meta">First comment: ${escapeHtml(item.firstComment)}</p>
+      <label class="check">
+        <input type="checkbox" data-jan-posted="${item.id}" ${posted[item.id] ? "checked" : ""} />
+        <span>Mark posted</span>
+      </label>
+      <div class="actions">
+        ${item.say ? `<button data-jan-copy="${item.id}" data-jan-field="say">Copy script</button>` : ""}
+        <button class="ghost" data-jan-copy="${item.id}" data-jan-field="caption">Copy caption</button>
+        <button class="ghost" data-jan-copy="${item.id}" data-jan-field="hook">Copy hook</button>
+      </div>
+    </article>
   `;
 }
 
@@ -460,7 +533,7 @@ function method() {
   `;
 }
 
-const views = { home, radar, numbers, fuel, score, checks, tech, posts, studio, desk, method };
+const views = { home, january, radar, numbers, fuel, score, checks, tech, posts, studio, desk, method };
 
 function escapeHtml(value) {
   return String(value)
@@ -586,6 +659,34 @@ function bind() {
       document.querySelector("#save-state").textContent = "Saved in this browser.";
     });
   }
+  document.querySelectorAll("[data-jan-copy]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const item = januaryItems().find((entry) => entry.id === button.dataset.janCopy);
+      const field = button.dataset.janField;
+      const text = field === "hook" ? item.hook : item[field];
+      await navigator.clipboard.writeText(text);
+      button.textContent = "Copied";
+    });
+  });
+  document.querySelectorAll("[data-jan-jump]").forEach((button) => {
+    button.addEventListener("click", () => {
+      document.querySelector(`#jan-${button.dataset.janJump}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+  document.querySelectorAll("[data-jan-posted]").forEach((box) => {
+    box.addEventListener("change", () => {
+      const data = loadDesk();
+      data.januaryPosted = data.januaryPosted || {};
+      data.januaryPosted[box.dataset.janPosted] = box.checked;
+      saveDesk(data);
+      const total = januaryItems().length;
+      const finished = Object.values(data.januaryPosted).filter(Boolean).length;
+      const count = document.querySelector("#january-count");
+      if (count) {
+        count.textContent = `${finished} of ${total} January items marked posted. Target for the month is a working daily habit. 20,000 followers is a later result, not a January promise.`;
+      }
+    });
+  });
   const addTrend = document.querySelector("#add-trend");
   if (addTrend) {
     addTrend.addEventListener("click", () => {
