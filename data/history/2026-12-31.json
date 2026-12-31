@@ -1,6 +1,6 @@
 {
-  "ingestedAt": "2026-12-31T19:14:15.632867+00:00",
-  "ingestedAtLabel": "31 December 2026, 19:14 UTC",
+  "ingestedAt": "2026-12-31T19:56:04.532952+00:00",
+  "ingestedAtLabel": "31 December 2026, 19:56 UTC",
   "sources": {
     "gss": {
       "ok": true,
@@ -88,42 +88,42 @@
       "data": [
         {
           "rank": 1,
-          "topic": "Prof Klutse",
-          "civic": true
-        },
-        {
-          "rank": 2,
           "topic": "Happy New Year",
           "civic": false
         },
         {
-          "rank": 3,
-          "topic": "#FTYRAVE27",
-          "civic": false
+          "rank": 2,
+          "topic": "Prof Klutse",
+          "civic": true
         },
         {
-          "rank": 4,
+          "rank": 3,
           "topic": "JJ Gabriel",
           "civic": false
         },
         {
+          "rank": 4,
+          "topic": "#FTYRAVE27",
+          "civic": false
+        },
+        {
           "rank": 5,
-          "topic": "#SupercarSpectacle",
-          "civic": false
-        },
-        {
-          "rank": 6,
-          "topic": "Borteyman Stadium",
-          "civic": false
-        },
-        {
-          "rank": 7,
           "topic": "Kumasi Expressway",
           "civic": true
         },
         {
-          "rank": 8,
+          "rank": 6,
           "topic": "Endrick",
+          "civic": false
+        },
+        {
+          "rank": 7,
+          "topic": "Stake",
+          "civic": false
+        },
+        {
+          "rank": 8,
+          "topic": "McLaren",
           "civic": false
         },
         {
@@ -133,68 +133,68 @@
         },
         {
           "rank": 10,
-          "topic": "McLaren",
-          "civic": false
-        },
-        {
-          "rank": 11,
-          "topic": "obuasi",
-          "civic": false
-        },
-        {
-          "rank": 12,
-          "topic": "Adenta Foster Home",
-          "civic": false
-        },
-        {
-          "rank": 13,
           "topic": "Estevao",
           "civic": false
         },
         {
-          "rank": 14,
-          "topic": "Ipswich",
-          "civic": false
-        },
-        {
-          "rank": 15,
+          "rank": 11,
           "topic": "Lunin",
           "civic": false
         },
         {
-          "rank": 16,
+          "rank": 12,
+          "topic": "Borteyman Stadium",
+          "civic": false
+        },
+        {
+          "rank": 13,
           "topic": "#fivehourswithmario",
           "civic": false
         },
         {
-          "rank": 17,
+          "rank": 14,
           "topic": "#fop2026",
           "civic": false
         },
         {
-          "rank": 18,
-          "topic": "Bishop Joel Duncan-Williams",
-          "civic": false
-        },
-        {
-          "rank": 19,
+          "rank": 15,
           "topic": "Mings",
           "civic": false
         },
         {
-          "rank": 20,
-          "topic": "Stake",
+          "rank": 16,
+          "topic": "Ipswich",
           "civic": false
         },
         {
-          "rank": 21,
+          "rank": 17,
           "topic": "Tom Saintfiet",
           "civic": false
         },
         {
-          "rank": 22,
+          "rank": 18,
+          "topic": "#SupercarSpectacle",
+          "civic": false
+        },
+        {
+          "rank": 19,
+          "topic": "Bishop Joel Duncan-Williams",
+          "civic": false
+        },
+        {
+          "rank": 20,
+          "topic": "Adenta Foster Home",
+          "civic": false
+        },
+        {
+          "rank": 21,
           "topic": "WHAT A YEAR",
           "civic": false
+        },
+        {
+          "rank": 22,
+          "topic": "GETFUND",
+          "civic": true
         },
         {
           "rank": 23,
@@ -203,12 +203,12 @@
         },
         {
           "rank": 24,
-          "topic": "Xlimkid",
+          "topic": "Nigerians",
           "civic": false
         },
         {
           "rank": 25,
-          "topic": "Nigerians",
+          "topic": "Courtois",
           "civic": false
         }
       ]
@@ -228,14 +228,9 @@
           "published": "Thu, 31 Dec 2026 12:00:00 GMT"
         },
         {
-          "title": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5",
-          "published": "Tue, 29 Dec 2026 19:54:00 GMT"
-        },
-        {
-          "title": "The Year of the Firsts: Ghanaian women who made history in 2026 - GhanaWeb",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ktTVNVNGJJa3hlZ1RHQlEwSEViUXVIcnFzNEVpUFEtQlViOHBDRmp6VWdXM1VmRjZSUUV3d3BZajFmRVM5S05JdjlrdWJlT01pQlp5MGdmQjZUQXlqYzZTQl9ROTFSVnkxVFFTYWJ6ZXNPQzRQNUwtbm9QWW1sOVR4elo5ZGl5dDA0d3ZYTF9Rd25HaldVZE9ub1ltZmV1QW1Dckp1WHU4b1Z1UmhibWFIcGdaeWYxZ2QtRUZB?oc=5",
-          "published": "Thu, 31 Dec 2026 11:31:30 GMT"
+          "title": "12 Countries that have welcomed 2027 while Ghana waits for midnight - Pulse Ghana",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUZsZ3RFNFZ3R1hkczU3aWl4TUpjdUFjcDdHSmFJZE5RUTI3bnBLcmN2dG1TWXZ5eFdId05zRmlmRkU3NTVjbnhLMTNrUlBWRlJzOGNkOVlGXzNzWVBvWnE2NUp4UGRnQ2V6VF9jQmFoOHNvTmc3VzRldEFjdE9OaG95a3VBek5feEJQaW9xU29fNXow?oc=5",
+          "published": "Thu, 31 Dec 2026 17:30:15 GMT"
         },
         {
           "title": "Ghana lost 39 peacekeepers as UNIFIL ends its 48-year Lebanon mission - Yen News",
@@ -243,9 +238,9 @@
           "published": "Thu, 31 Dec 2026 10:40:09 GMT"
         },
         {
-          "title": "12 Countries that have welcomed 2027 while Ghana waits for midnight - Pulse Ghana",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUZsZ3RFNFZ3R1hkczU3aWl4TUpjdUFjcDdHSmFJZE5RUTI3bnBLcmN2dG1TWXZ5eFdId05zRmlmRkU3NTVjbnhLMTNrUlBWRlJzOGNkOVlGXzNzWVBvWnE2NUp4UGRnQ2V6VF9jQmFoOHNvTmc3VzRldEFjdE9OaG95a3VBek5feEJQaW9xU29fNXow?oc=5",
-          "published": "Thu, 31 Dec 2026 17:30:15 GMT"
+          "title": "The Year of the Firsts: Ghanaian women who made history in 2026 - GhanaWeb",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ktTVNVNGJJa3hlZ1RHQlEwSEViUXVIcnFzNEVpUFEtQlViOHBDRmp6VWdXM1VmRjZSUUV3d3BZajFmRVM5S05JdjlrdWJlT01pQlp5MGdmQjZUQXlqYzZTQl9ROTFSVnkxVFFTYWJ6ZXNPQzRQNUwtbm9QWW1sOVR4elo5ZGl5dDA0d3ZYTF9Rd25HaldVZE9ub1ltZmV1QW1Dckp1WHU4b1Z1UmhibWFIcGdaeWYxZ2QtRUZB?oc=5",
+          "published": "Thu, 31 Dec 2026 11:31:30 GMT"
         },
         {
           "title": "Tottenham congratulate former Ghana coach Chris Hughton on receiving OBE - GhanaSoccernet",
@@ -268,6 +263,11 @@
           "published": "Thu, 31 Dec 2026 06:20:29 GMT"
         },
         {
+          "title": "Kantanka Group targets Ghana\u2019s telecommunications market with SafoTel - MyJoyOnline",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMTRnM2FlNk40SkhJTTlDWUFISmFhSGYyazVRUEdFYU85X2VNVVVhZkxReTN0WHA1QTJNM25xM1B3SlhseHFhVl9lNmdXblhCVmtoMU42T21lSE1adldocmM1OE9DUkZrcTNWTXNnY1c0akMxcG9VRkFPYVFDNFUyM3pqTHlta1M0d2x1S0VnaDBMYmFZRDU5ZS1KWHVLZw?oc=5",
+          "published": "Thu, 31 Dec 2026 10:19:44 GMT"
+        },
+        {
           "title": "Ghana: 5 political battles that will define the race for power in 2028 - The Africa Report",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWdXUkVuNVZObWc4OEZkeUxmNzNNOS1mM2F0Y3hNeGpiS0pmaFRKREhxU2NSYV95Ujd4T2xQc1p5dnV5VW55TXRGdllGLWptSFZOZDFhNURjNTlkQTF0anZTSUZPWmJwbENTdzF3dTR6dG50WmhLM0o0OU9BOU9aSUlrVnNJakVfN3M4dnA1cllJTlRWWGNsTVpyeGhVMllJMXhZbE1ra2c3Um1LM2c?oc=5",
           "published": "Thu, 31 Dec 2026 10:49:45 GMT"
@@ -285,7 +285,7 @@
       "day": "31 Dec 2026",
       "pillar": "Radar",
       "title": "Prof Klutse",
-      "caption": "Prof Klutse is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 1 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "caption": "Prof Klutse is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 2 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
       "firstComment": "Source to verify: https://trends24.in/ghana/",
       "facts": [
         "Prof Klutse is trending or newly published",
@@ -299,7 +299,7 @@
       "day": "31 Dec 2026",
       "pillar": "Radar",
       "title": "Kumasi Expressway",
-      "caption": "Kumasi Expressway is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 7 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "caption": "Kumasi Expressway is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 5 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
       "firstComment": "Source to verify: https://trends24.in/ghana/",
       "facts": [
         "Kumasi Expressway is trending or newly published",
@@ -317,6 +317,20 @@
       "firstComment": "Source to verify: https://trends24.in/ghana/",
       "facts": [
         "#NewEconomy is trending or newly published",
+        "Primary source, date, and unit still needed",
+        "No number goes out without a receipt"
+      ],
+      "source": "trends24 Ghana",
+      "status": "needs-check"
+    },
+    {
+      "day": "31 Dec 2026",
+      "pillar": "Radar",
+      "title": "GETFUND",
+      "caption": "GETFUND is in the Ghana conversation today.\n\nWhy it is on the desk: Ranked 22 on the Ghana X board.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: trends24 Ghana\nhttps://trends24.in/ghana/\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
+      "firstComment": "Source to verify: https://trends24.in/ghana/",
+      "facts": [
+        "GETFUND is trending or newly published",
         "Primary source, date, and unit still needed",
         "No number goes out without a receipt"
       ],
@@ -401,20 +415,6 @@
       "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRy1PcDRqd29pR3A0VHlFMFlRM0NFVHNSTmJVRUpJQjZUaEU2Mzh1QUxaZHFqNXc0MGhqd3B6YWtwbDdENVp3dC1EeW5ESnMtajFmaEY1ZHBDb09CbV9wV2JlVzdTSzF5cUhpVzYxQlpBejNKY1lKTTJuZXU0Qi1lNmplcmktbE5nbGp6T0I1Z2lIMFUyeFNTQzBMb3JjSWc2eU4zdHhuV2pnQXZGNVZnYWxDdWpPTXlsbEI5Z3U2dHc?oc=5",
       "facts": [
         "GFA pays US$5m World Cup windfall into Ghana Sports Fund, US$8m to follow - Graphic Online is trending or newly published",
-        "Primary source, date, and unit still needed",
-        "No number goes out without a receipt"
-      ],
-      "source": "Google News Ghana",
-      "status": "needs-check"
-    },
-    {
-      "day": "31 Dec 2026",
-      "pillar": "Radar",
-      "title": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior",
-      "caption": "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior is in the Ghana conversation today.\n\nWhy it is on the desk: This headline is in the Ghana news feed today.\n\nWhat I can confirm so far:\nThis draft is waiting for a primary source, a date, and a unit.\n\nWhat is still unknown:\nThe exact claim, the speaker, and the official figure.\n\nStarting source: Google News Ghana\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5\n\nIf you have the original post or the official notice, send it. I will not publish a number without a receipt.\n\n#Ghana #PublicNumbers",
-      "firstComment": "Source to verify: https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDJpT2toUEJNNm9IT05rVDFwRVQzRGlCUm9ZakxYclh4ZTJaQnF5OHRtNWJYdzkxTUhxZU1IR0pzXzVZWEhoMG1qOU1Fa2ZUY2d6LTZiRkFMWE9ZTVJkOXFfR3hRXzNTNWV1MkJBZ25WeTRKZHJ4TVVxaUo1MktMUzhwRENLdi0yYkFnY29YOEJaS0c0dERuMlM1SWo1MEp0Q25Pa1psd2xxX2QwX0VLa2czOFY?oc=5",
-      "facts": [
-        "Declaration Of Friday, 1st January, And 8th January 2027 As Public Holidays - Ministry of the Interior is trending or newly published",
         "Primary source, date, and unit still needed",
         "No number goes out without a receipt"
       ],
